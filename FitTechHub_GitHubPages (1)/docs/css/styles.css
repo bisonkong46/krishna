@@ -1,0 +1,18 @@
+
+/* Base */
+:root { --ring: 0 0% 0%; }
+body { color: #111827; font-size: 1rem; line-height: 1.6; }
+h1, h2, h3, .navbar-brand { color: #0f172a; }
+.hero {
+  background: linear-gradient(135deg, #eef2ff 0%, #e0f2fe 50%, #dcfce7 100%);
+  color: #0f172a;
+}
+.hero .btn { box-shadow: 0 8px 20px rgba(37,99,235,.18); }
+.hero-card { background: rgba(255,255,255,0.9); }
+.cookie-banner {
+  position: fixed; bottom: 0; left: 0; right: 0;
+  background: rgba(0,0,0,0.85); color: #fff;
+  padding: .75rem 0; z-index: 1080; backdrop-filter: blur(4px);
+}
+.card { border-radius: 1rem; }
+.btn { border-radius: .8rem; }
